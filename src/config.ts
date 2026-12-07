@@ -16,7 +16,7 @@ export const FIRMA = {
 const doHref = (numer: string) => `+48${numer.replace(/\D/g, '')}`;
 
 /** Numer, pod którym odbiera agent. Wszystkie CTA na stronie. */
-export const telefonAi = '+48 221 811 286';
+export const telefonAi = '+48 221 811 248';
 export const telefonAiHref = doHref(telefonAi);
 
 /** Numer prywatny — kontakt bezpośredni w stopce. Nie trafia do CTA agenta. */
